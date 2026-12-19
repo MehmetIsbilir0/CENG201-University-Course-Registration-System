@@ -28,5 +28,34 @@ public class Main {
         System.out.println("====== After Deleting ======");
         studentList.printList();
 
+
+        System.out.println("========= Task 2: Course Registration Queue =========\n");
+
+        RegistrationQueue registrationQueue = new RegistrationQueue();
+
+        // Add 8 requests
+        registrationQueue.enqueue(new RegistrationRequest(240444045, "CENG201", 1001));
+        registrationQueue.enqueue(new RegistrationRequest(240446052, "CENG204", 1002));
+        registrationQueue.enqueue(new RegistrationRequest(240444020, "MATH101", 1003));
+        registrationQueue.enqueue(new RegistrationRequest(240446030, "PHYS102", 1004));
+        registrationQueue.enqueue(new RegistrationRequest(240446036, "SENG203", 1005));
+        registrationQueue.enqueue(new RegistrationRequest(240446025, "CENG210", 1006));
+        registrationQueue.enqueue(new RegistrationRequest(240446042, "MATH205", 1007));
+        registrationQueue.enqueue(new RegistrationRequest(240446013, "SENG212", 1008));
+
+        System.out.print("====== Before Dequeuing ======");
+        registrationQueue.printQueue();
+        // Size of queue
+        System.out.println("Size: " + registrationQueue.size() + "\n");
+
+        // Delete requests
+        registrationQueue.dequeue();
+        registrationQueue.dequeue();
+        registrationQueue.dequeue();
+
+        System.out.print("====== After Dequeuing ======");
+        registrationQueue.printQueue();
+        // Size of queue
+        System.out.println("Size: " + registrationQueue.size() + "\n");
     }
 }
