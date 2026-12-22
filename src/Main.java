@@ -57,5 +57,33 @@ public class Main {
         registrationQueue.printQueue();
         // Size of queue
         System.out.println("Size: " + registrationQueue.size() + "\n");
+
+
+        System.out.println("========= Task 3: Course Drop Stack  =========\n");
+
+        DropStack dropStack = new DropStack();
+
+        // Add 5 record
+        dropStack.push(new DropRecord(240446030, "PHYS102", 1004));
+        dropStack.push(new DropRecord(240446036, "SENG203", 1005));
+        dropStack.push(new DropRecord(240446025, "CENG210", 1006));
+        dropStack.push(new DropRecord(240446042, "MATH205", 1007));
+        dropStack.push(new DropRecord(240446013, "SENG212", 1008));
+
+        System.out.print("====== Before Popping ======");
+        dropStack.printStack();
+
+        // Print last record
+        dropStack.peek();
+
+        // Delete last 2 record
+        dropStack.pop();
+        dropStack.pop();
+
+        System.out.print("\n====== After Popping ======");
+        dropStack.printStack();
+
+        // Print last record
+        dropStack.peek();
     }
 }
