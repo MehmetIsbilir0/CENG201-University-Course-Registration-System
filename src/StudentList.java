@@ -122,4 +122,30 @@ public class StudentList {
             System.out.println();
         }
     }
+
+    // Sort students by their GPA
+    public void sortByGpa(){
+        if (head == null || head.next == null){
+            System.out.println("List is empty OR already sorted.");
+            return; // List is empty or has only 1 student
+        }
+
+        boolean swapped = true;
+
+        while (swapped){
+            swapped = false;
+            Node current = head;
+
+            while (current.next != null){
+                // Swap student data if out of order
+                if (current.data.getGpa() > current.next.data.getGpa()){
+                    Student temp = current.data;
+                    current.data = current.next.data;
+                    current.next.data = temp;
+                    swapped = true;
+                }
+                current = current.next;
+            }
+        }
+    }
 }
