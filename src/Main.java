@@ -125,7 +125,6 @@ public class Main {
 
         // Sort students by their GPA and print all their data
         System.out.println("========== Students Sorted by GPA ==========\n");
-        universitySystem.studentList.sortByGpa();
-        universitySystem.studentList.printList();
+        universitySystem.printStudentsByGpa();
     }
 }

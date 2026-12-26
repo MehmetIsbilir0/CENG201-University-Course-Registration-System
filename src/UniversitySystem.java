@@ -57,4 +57,10 @@ public class UniversitySystem {
         dropStack.printStack();
     }
 
+    // Sort students by their GPA and print
+    public void printStudentsByGpa(){
+        studentList.sortByGpa();
+        studentList.printList();
+    }
+
 }
